@@ -1,0 +1,78 @@
+div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+div #form {
+    padding: 50px;
+    #inputValue {
+        border-radius: 5px;
+        border: 1px solid rgb(155, 201, 155);
+    }
+    #inputValue:focus {
+        outline: 0px;
+    }
+    button {
+        height: 22px;
+        width: 50px;
+        background-color: rgb(149, 222, 149);
+        border-radius: 5px;
+        border: 1px solid rgb(196, 167, 167);
+    }
+    button:hovor {
+        background-color: rgb(13, 174, 13);
+    }
+}
+
+
+button {
+    height: 22px;
+    width: 50px;
+    background-color: rgb(149, 222, 149);
+    border-radius: 10px;
+    border: 1px solid rgb(196, 167, 167);
+    margin-left: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+button:hover {
+        background-color: rgb(13, 174, 13);
+    }
+
+.edit-btn {
+    height: 22px;
+    width: 50px;
+    background-color: rgb(149, 222, 149);
+    border-radius: 5px;
+    border: 1px solid rgb(196, 167, 167);
+}
+
+.delete-btn {
+   height: 22px;
+    width: 50px;
+    background-color: rgb(149, 222, 149);
+    border-radius: 5px;
+    border: 1px solid rgb(196, 167, 167);
+}
+
+.save-btn {
+    height: 22px;
+    width: 50px;
+    background-color: rgb(149, 222, 149);
+    border-radius: 5px;
+    border: 1px solid rgb(196, 167, 167);
+}
+
+.cancel-btn {
+    height: 22px;
+    width: 50px;
+    background-color: rgb(149, 222, 149);
+    border-radius: 5px;
+    border: 1px solid rgb(196, 167, 167);
+}
+
+button:hover {
+    opacity: 0.8;
+}
+

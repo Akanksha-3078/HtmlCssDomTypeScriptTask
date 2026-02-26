@@ -1,0 +1,350 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-card: #1a1a26;
+  --text-primary: #f0f0f5;
+  --text-secondary: #a0a0b8;
+  --accent: #ff4d2a;
+  --accent-glow: rgba(255, 77, 42, 0.25);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --link-color: #ff6b4a;
+  --link-hover: #ff8a70;
+  --radius: 12px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+
+center {
+  display: block;
+  padding: 60px 24px 40px;
+  text-align: center;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+center::before {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, var(--accent-glow), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+center > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.1rem, 3vw, 1.6rem);
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 32px 24px 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  margin-left: 40px;
+}
+
+p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 4px 0;
+  padding: 0 24px;
+}
+
+center p {
+  padding: 0;
+}
+
+b {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+i {
+  color: var(--text-secondary);
+  font-style: italic;
+  opacity: 0.85;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: var(--border-color);
+  margin: 24px 40px;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s ease, transform 0.25s ease;
+  position: relative;
+}
+
+a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--link-hover);
+  transition: width 0.3s ease;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+  padding: 8px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+ul li {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+ul li:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent);
+}
+
+ul li a {
+  display: block;
+  padding: 16px 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+ul li a::after {
+  display: none;
+}
+
+ul li a::before {
+  content: '\2192';
+  margin-right: 10px;
+  font-size: 1rem;
+  opacity: 0;
+  transition: opacity 0.25s ease, margin-right 0.25s ease;
+}
+
+ul li:hover a::before {
+  opacity: 1;
+  margin-right: 10px;
+}
+
+/* --- Ordered List (Fest Highlights) --- */
+ol {
+  list-style: none;
+  counter-reset: highlights;
+  padding: 8px 40px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+ol li {
+  counter-increment: highlights;
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  margin-bottom: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+ol li:hover {
+  transform: translateX(6px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent);
+}
+
+ol li::before {
+  content: counter(highlights, decimal-leading-zero);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-right: 16px;
+  min-width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--accent);
+  border-radius: 6px;
+}
+
+
+marquee {
+  display: block;
+  background: var(--accent);
+  color: var(--bg-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  padding: 14px 24px;
+  margin: 12px 40px;
+  border-radius: var(--radius);
+}
+
+img {
+  display: block;
+  max-width: calc(100% - 80px);
+  height: auto;
+  margin: 16px 40px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  object-fit: cover;
+}
+
+h3 + p {
+  padding-left: 40px;
+}
+
+body > center:last-of-type {
+  background: var(--bg-secondary);
+  padding: 32px 24px;
+  border-top: 1px solid var(--border-color);
+  margin-top: 24px;
+}
+
+body > center:last-of-type p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  h3 {
+    margin-left: 20px;
+  }
+
+  ul {
+    padding: 8px 20px;
+    grid-template-columns: 1fr;
+  }
+
+  ol {
+    padding: 8px 20px;
+  }
+
+  hr {
+    margin: 20px 20px;
+  }
+
+  marquee {
+    margin: 12px 20px;
+  }
+
+  img {
+    max-width: calc(100% - 40px);
+    margin: 16px 20px;
+  }
+
+  p {
+    padding: 0 20px;
+  }
+
+  center {
+    padding: 40px 16px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    letter-spacing: 1px;
+  }
+
+  ul li a {
+    padding: 12px 16px;
+    font-size: 0.9rem;
+  }
+
+  ol li {
+    padding: 12px 16px;
+    font-size: 0.9rem;
+  }
+}

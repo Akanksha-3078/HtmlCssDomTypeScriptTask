@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RIVERA 2026 - Registration Form</title>
+    <link rel="stylesheet" href="styleR.css">
+</head>
+<body>
+
+<center>
+    <h1>RIVERA 2026 Registration Form</h1>
+    <p><i>Fill the form carefully to participate in the fest</i></p>
+</center>
+
+<hr>
+
+<form action="" method="get">
+
+    <!-- Personal Details -->
+    <h3> Personal Details</h3>
+
+    <!-- <label>Full Name:</label><br>
+    <input type="text" name="fullname" value="" required>
+    <br><br> -->
+    <label>First Name:</label><br>
+<input type="text" name="firstname" placeholder="Enter your first name" required>
+<br><br>
+
+<label>Last Name:</label><br>
+<input type="text" name="lastname" placeholder="Enter your last name" required>
+<br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" placeholder="example@gmail.com" required>
+    <br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required>
+    <br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10 digit number">
+    <br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age" min="16" max="30" value="20">
+    <br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob">
+    <br><br>
+
+    <hr>
+
+    
+    <h3>Gender</h3>
+
+    <input type="radio" name="gender" value="female" checked> Female
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="other"> Other
+    <br><br>
+
+    <hr>
+
+    
+    <h3>Select Events</h3>
+
+    <input type="checkbox" name="event" value="robo"> Robo War<br>
+    <input type="checkbox" name="event" value="drone"> Drone Making<br>
+    <input type="checkbox" name="event" value="dj"> DJ Night<br>
+    <input type="checkbox" name="event" value="hackathon"> Hackathon<br>
+    <input type="checkbox" name="event" value="gaming"> Gaming Tournament<br><br>
+
+    <hr>
+
+    
+    <h3>Select Department</h3>
+
+    <select name="department">
+        <option disabled selected hidden>Select Department</option>
+        <option value="cse">Computer Science</option>
+        <option value="ece">Electronics & Communication</option>
+        <option value="me">Mechanical</option>
+        <option value="ce">Civil</option>
+    </select>
+
+    <br><br>
+
+    <hr>
+
+   
+    <h3>Upload Student ID (JPG/PNG only)</h3>
+
+    <input type="file" name="idcard" accept=".jpg,.jpeg,.png">
+    <br><br>
+
+    <hr>
+
+    
+    <h3>Address</h3>
+
+    <textarea name="address" rows="4" cols="40">
+Haldia Institute of Technology
+West Bengal
+    </textarea>
+
+    <br><br>
+
+    <hr>
+
+    
+    <center>
+        <input type="submit" value="Register Now ">
+        <input type="reset" value="Clear Form">
+    </center>
+
+</form>
+
+<hr>
+
+<center>
+    <a href="Home.html">⬅ Back to Home</a>
+</center>
+
+</body>
+</html>
